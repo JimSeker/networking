@@ -23,6 +23,9 @@ Android Network Examples
 
 `TcpDemo_kt` (kotlin) is complete example with 2 fragments.  One is the client code and the other is server code.  on 2 different phones/emulators choose one for the client and the other for the server code.  It shows how to do basic network code.  they communicate via network socket.
 
+`TcpDemo2` (java) is complete example with 2 fragments.  Is the same TcpDemo, but instead of direct threading, it uses 
+executor for concurrent (ie threads) and handler to post to the UI thread.  it simplies the code alot between TcpDemo and TcpDemo2.  
+
 `WebVeiwDemo` (java) shows how to use the webView widget. Also uses menus.
 
 `WebVeiwDemo_kt` (kotlin) shows how to use the webView widget. Also uses menus.

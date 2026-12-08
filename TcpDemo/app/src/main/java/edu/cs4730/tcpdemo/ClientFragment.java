@@ -1,11 +1,9 @@
 package edu.cs4730.tcpdemo;
 
+import android.annotation.SuppressLint;
 import android.os.Bundle;
 
 import androidx.annotation.NonNull;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
 import androidx.fragment.app.Fragment;
 
 import android.os.Handler;
@@ -24,7 +22,6 @@ import java.net.InetAddress;
 import java.net.Socket;
 
 import edu.cs4730.tcpdemo.databinding.FragmentClientBinding;
-import edu.cs4730.tcpdemo.databinding.FragmentServerBinding;
 
 public class ClientFragment extends Fragment {
     FragmentClientBinding binding;
@@ -48,6 +45,8 @@ public class ClientFragment extends Fragment {
         //hostname.setText("10.121.174.200");
 
         binding.makeconn.setOnClickListener(new View.OnClickListener() {
+
+            @SuppressLint("ThreadConstraint")
             @Override
             public void onClick(View v) {
                 doNetwork stuff = new doNetwork();

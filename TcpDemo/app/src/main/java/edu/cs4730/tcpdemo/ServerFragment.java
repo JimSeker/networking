@@ -1,5 +1,6 @@
 package edu.cs4730.tcpdemo;
 
+import android.annotation.SuppressLint;
 import android.app.Service;
 import android.net.wifi.WifiManager;
 import android.os.Bundle;
@@ -44,6 +45,7 @@ public class ServerFragment extends Fragment {
 
         binding.logger.append("\n\n");
         binding.makeconn.setOnClickListener(new View.OnClickListener() {
+            @SuppressLint("ThreadConstraint")
             @Override
             public void onClick(View view) {
                 //this way creates the thread anonymously.  quick and dirty, but generally a bad idea.
